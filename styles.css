@@ -136,7 +136,7 @@ section{padding:120px 0}
 .words-row{
   white-space:nowrap;
   font-family:"Playfair Display",Georgia,serif;
-  font-size:clamp(2.4rem,5.8vw,6.2rem);
+  font-size:clamp(2.2rem,5vw,5.5rem);
   line-height:1;
   letter-spacing:-.03em;
 }
